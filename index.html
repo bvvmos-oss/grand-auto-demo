@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="description" content="Учебная карточка Grand Auto с остатком по пяти магазинам и локальным редактированием реквизитов.">
+<title>Масляный фильтр · Гранд-Авто</title>
+<style>
+:root{color:#20292d;background:#f7f6f3;font:16px/1.5 Arial,Helvetica,sans-serif;--red:#af3028;--line:#daddd9;--muted:#586469}
+*{box-sizing:border-box}body{margin:0}button,input,select{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #aa3028;outline-offset:3px}
+.wrap{width:min(1060px,calc(100% - 48px));margin-inline:auto}header{background:#fff;border-bottom:1px solid var(--line)}
+.head{min-height:77px;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.logo{display:flex;gap:.65rem;align-items:center}.logo i{width:30px;height:34px;background:#c5362b;clip-path:polygon(0 100%,40% 0,61% 0,100% 100%,73% 100%,62% 70%,36% 70%,26% 100%)}.logo strong,.logo small{display:block}.logo strong{font-size:1.15rem;letter-spacing:.025em;line-height:1.2}.logo small{color:var(--muted);font-size:.64rem;letter-spacing:.14em}.mode{font-size:.87rem;color:var(--muted)}
+main{padding:2rem 0 3rem}.top{display:flex;justify-content:space-between;align-items:flex-start;gap:2rem;flex-wrap:wrap}
+h1,h2,h3{letter-spacing:-.035em;line-height:1.14}h1{font-size:clamp(2rem,4.2vw,3.55rem);margin:.1rem 0 .45rem}h2{font-size:clamp(1.45rem,3vw,2rem);margin:0}h3{font-size:1.14rem;margin:0 0 .3rem}
+.lead{margin:0;color:var(--muted)}.lead strong{color:#20292d}.selectors{display:flex;gap:1rem;flex-wrap:wrap}.selectors label,.edit label{display:grid;gap:.3rem;color:#374348;font-weight:600;font-size:.85rem}
+select,input{font-weight:400;background:#fff;color:#20292d;padding:.53rem .65rem;border:1px solid #b7c0ba;border-radius:6px;max-width:100%;min-width:0}
+.section-head{margin:2.1rem 0 .75rem;display:flex;justify-content:space-between;align-items:flex-end;gap:1rem;flex-wrap:wrap}.section-head p{margin:.4rem 0 0;color:var(--muted)}
+ul{list-style:none;padding:0;margin:0}.row{display:grid;grid-template-columns:1.2fr 1.15fr .8fr max-content;gap:1rem;align-items:start;background:#fff;border:1px solid var(--line);border-bottom-width:0;padding:1.05rem 1.2rem}.row:first-child{border-radius:12px 12px 0 0}.row:last-child{border-bottom-width:1px;border-radius:0 0 12px 12px}
+.row p{margin:0;overflow-wrap:anywhere}.sub{color:var(--muted);font-size:.86rem}.code{color:var(--muted);font-size:.78rem;letter-spacing:.035em}.availability{display:inline-flex;align-items:baseline;gap:.45rem;line-height:1.3;font-weight:bold}.availability::before{content:"";width:.55rem;height:.55rem;border-radius:100%;background:#687277;flex:none}.available{color:#245b37}.available::before{background:#408855}.unknown{color:#84531a}.unknown::before{background:#ae762c}
+.button{border:1px solid #adb7b2;background:white;color:#233035;border-radius:7px;min-height:38px;padding:.4rem .8rem;font-weight:600;white-space:nowrap}.button:hover{background:#f2f3ef}.primary{background:var(--red);color:white;border-color:var(--red)}.primary:hover{background:#91261f}.caption{font-size:.88rem;color:var(--muted);margin:1rem 0}.edit{grid-column:1/-1;border-top:1px solid var(--line);padding-top:1rem}.edit-grid{display:grid;grid-template-columns:1fr 1fr;gap:.8rem 1rem}.edit-actions{display:flex;gap:.65rem;margin-top:.85rem;flex-wrap:wrap}.notice{font-size:.94rem;color:#20522d}.notice:empty{display:none}footer{border-top:1px solid var(--line);color:var(--muted);padding:1rem 0;font-size:.85rem}.skip{position:absolute;top:-100px;left:1rem;padding:.5rem;background:white;color:var(--red)}.skip:focus{top:.3rem}.row [hidden]{display:none}
+@media(max-width:850px){.row{grid-template-columns:1fr 1fr}.row .edit-toggle{justify-self:end}.top{gap:1rem}.edit-grid{grid-template-columns:1fr 1fr}}@media(max-width:520px){.wrap{width:calc(100% - 28px)}.head{min-height:65px}.mode{max-width:95px;text-align:right;font-size:.77rem}main{padding:1.4rem 0 2rem}.selectors,.selectors label,.section-head label{width:100%}.row{display:flex;flex-direction:column;gap:.55rem}.edit{width:100%}.edit-grid{grid-template-columns:1fr}.section-head{margin-top:1.5rem}}
+.basket-line,details{background:white;border:1px solid var(--line);border-radius:8px;margin:.6rem 0;padding:1rem}.basket-line label{margin:.5rem 0}.basket-line input[type=number]{width:6rem}summary{cursor:pointer;font-weight:bold}button:disabled{opacity:.5}.basket-line label:first-child{display:flex;align-items:center;gap:.6rem}#history p{overflow-wrap:anywhere}</style></head>
+<body><a class="skip" href="#card">К карточке товара</a>
+<header><div class="wrap head"><div class="logo"><i aria-hidden="true"></i><span><strong>ГРАНД-АВТО</strong><small>АВТОЗАПЧАСТИ</small></span></div><a class="button" href="#basket">Корзина</a><span class="mode">Учебный магазин</span></div></header>
+<main class="wrap" id="card">
+<div class="top"><div><h1 id="product-name">Масляный фильтр</h1><p class="lead"><strong>HYUNDAI/KIA</strong> · OEM <span id="oem">26300-35505</span> · <span id="price">123,45 ₽</span> / шт.</p></div>
+<div class="selectors"><label>Товар<select id="product"><option value="test-filter">Масляный фильтр</option><option value="test-air">Воздушный фильтр двигателя</option></select></label></div></div>
+<div class="section-head"><div><h2>Наличие по магазинам</h2><p>Выберите магазин для подачи заявки.</p></div></div>
+<ul id="stores" aria-label="Пять торговых точек"></ul>
+<noscript><p>Для выбора товара и магазина включите JavaScript в браузере.</p></noscript>
+<section tabindex="-1" id="notice" role="status" aria-live="polite" class="notice"></section>
+
+<section id="basket"><div class="section-head"><h2>Корзина</h2></div><p>Для каждого выбранного магазина будет создана отдельная заявка. Используйте только учебные комментарии.</p><div id="rows"></div><p id="selected-total" role="status"></p><div class="edit-actions"><button class="button primary" id="selected">Оформить выбранные</button><button class="button" id="all">Оформить все</button></div></section><section><div class="section-head"><h2>Мои заявки</h2></div><div id="history"></div></section></main><footer><div class="wrap">Демонстрационные заявки сохраняются только в вашем браузере. Цены в рублях. Обмена с магазинами и 1С нет.</div></footer>
+<script>
+"use strict";
+(() => {
+  const productData = {
+    "test-filter": {name:"Масляный фильтр", oem:"26300-35505", price:"123,45 ₽", stock:[1,3,0,2,0]},
+    "test-air": {name:"Воздушный фильтр двигателя", oem:"28113-L1000", price:"131,45 ₽", stock:[0,1,2,0,4]}
+  };
+  const shops = Array.from({length:5}, (_,i) => {
+    const n = String(i+1).padStart(2,"0");
+    return {id:"DEMO-"+n, name:"Демонстрационный магазин "+n, address:"Учебная улица, дом "+(i+1),
+            phone:"+7 (000) 000-01-"+n, hours:"Пн–сб 09:00–18:00"};
+  });
+  const $ = id => document.getElementById(id);
+  const el = (tag, text, cls) => {
+    const node = document.createElement(tag);
+    if (text !== undefined) node.textContent = text;
+    if (cls) node.className = cls;
+    return node;
+  };
+  function draw() {
+    const product=productData[$("product").value];
+    $("product-name").textContent=product.name;$("oem").textContent=product.oem;$("price").textContent=product.price;
+    document.title=product.name+" · Гранд-Авто";
+    const list=$("stores");list.replaceChildren();
+    for (const [i,shop] of shops.entries()) {
+      const row=el("li",undefined,"row");row.dataset.id=shop.id;
+      const identity=el("div"),address=el("p",shop.address);address.className="address";
+      identity.append(el("small",shop.id,"code"),el("h3",shop.name),address);
+      const contact=el("div");contact.append(el("p",shop.phone),el("p",shop.hours,"sub"));
+      const n=product.stock[i], flag=el("div");
+      flag.append(el("p",n===null?"Наличие уточняется":n===0?"Нет в наличии":"В наличии","availability "+(n===null?"unknown":n===0?"empty":"available")));
+      flag.append(el("p",n===null?"Количество неизвестно":n+" шт.","sub stock-count"));
+      const available = n > 0;
+      const choose = el("button", available ? "Выбрать магазин" : "Уточнить у менеджера", "button");
+      choose.textContent=available?"В корзину":"В корзину для уточнения";
+      choose.addEventListener("click", () => {
+        const id=$("product").value, key=id+"/"+i;
+        const line=state.cart.find(r=>r.key===key);
+        if(line && line.qty>=99){say("До 99 шт. в строке.");return}
+        if(line)line.qty++; else state.cart.push({id,i,key,qty:1,comment:"",selected:true});
+        save(); basket(); say("Добавлено в корзину: "+product.name+" · "+shop.name);
+      });
+      row.append(identity,contact,flag,choose);
+      list.append(row);
+    }
+  }
+  const storageKey="grand-auto-demo-customer-requests-v2";
+  let state={cart:[],orders:[],serial:0};
+  try {const saved=JSON.parse(localStorage.getItem(storageKey));if(saved&&Array.isArray(saved.cart)&&Array.isArray(saved.orders)&&Number.isSafeInteger(saved.serial))state=saved;} catch {}
+  function say(message){$("notice").textContent=message}
+  function save(){try{localStorage.setItem(storageKey,JSON.stringify(state));return true}catch{say("Браузер запретил сохранение. Заявка не оформлена.");return false}}
+  function rub(cents){return (cents/100).toLocaleString("ru-RU",{minimumFractionDigits:2,maximumFractionDigits:2})+" ₽"}
+  function cents(id){return id==="test-filter"?12345:13145}
+  function basket(){
+    const rows=$("rows");rows.replaceChildren();
+    if(!state.cart.length)rows.append(el("p","Корзина пуста."));
+    for(const line of state.cart){
+      const product=productData[line.id],shop=shops[line.i];
+      const row=el("article",undefined,"basket-line"),title=el("label"),check=el("input");
+      check.type="checkbox";check.checked=line.selected;
+      title.append(check,el("strong",product.name+" · "+product.oem));
+      const q=el("input"),ql=el("label","Количество, шт.");q.type="number";q.min=1;q.max=99;q.step=1;q.value=line.qty;ql.append(q);
+      const note=el("input"),nl=el("label","Комментарий к позиции");note.maxLength=400;note.value=line.comment;nl.append(note);
+      const subtotal=el("p",rub(cents(line.id)*line.qty));
+      check.onchange=()=>{line.selected=check.checked;save();buttons()};
+      q.onchange=()=>{const v=Number(q.value);if(!Number.isInteger(v)||v<1||v>Number(q.max)){q.value=line.qty;say("Введите количество от 1 до "+q.max);return}line.qty=v;subtotal.textContent=rub(cents(line.id)*v);save();buttons()};
+      note.oninput=()=>{line.comment=note.value;save()};
+      const del=el("button","Удалить","button");del.onclick=()=>{state.cart=state.cart.filter(r=>r.key!==line.key);save();basket()};
+      row.append(title,el("p",shop.name+" · "+shop.address),ql,nl,subtotal,del);rows.append(row);
+    }
+    buttons(); const history=$("history");history.replaceChildren();
+    if(!state.orders.length)history.append(el("p","Оформленных заявок пока нет."));
+    for(const order of state.orders.slice().reverse()){
+      const card=el("details");card.open=order===state.orders[state.orders.length-1];
+      card.append(el("summary",order.number+" · "+rub(order.total)));
+      card.append(el("p","Заявка принята · "+new Date(order.time).toLocaleString("ru-RU")));
+      for(const row of order.lines)card.append(el("p",row.name+" · OEM "+row.oem+" · "+row.shop+" · "+row.address+" · "+row.qty+" шт. × "+rub(row.price)+(row.comment?" · "+row.comment:"")));
+      history.append(card);
+    }
+  }
+  function buttons(){
+    const total = state.cart.reduce((sum, line) => sum + line.qty * cents(line.id), 0);
+    const selectedTotal = state.cart.reduce((sum, line) => sum + (line.selected ? line.qty * cents(line.id) : 0), 0);
+    $("selected-total").textContent = state.cart.length ? "Выбрано на " + rub(selectedTotal) + " · Вся корзина: " + rub(total) : "";
+    $("selected").disabled = !state.cart.some(line => line.selected);
+    $("all").disabled = !state.cart.length;
+  }
+  function checkout(all){
+    const picked=state.cart.filter(r=>all||r.selected);if(!picked.length)return;
+    const before=JSON.stringify(state);
+    const numbers=[];
+    for(const shopIndex of new Set(picked.map(r=>r.i))){
+      const lines=picked.filter(r=>r.i===shopIndex).map(r=>({name:productData[r.id].name,oem:productData[r.id].oem,shop:shops[r.i].name,address:shops[r.i].address,qty:r.qty,comment:r.comment,price:cents(r.id)}));
+      const number="ДЕМО-"+String(++state.serial).padStart(6,"0");
+      numbers.push(number);
+      state.orders.push({number,time:Date.now(),total:lines.reduce((s,r)=>s+r.qty*r.price,0),lines});
+    }
+    state.cart=state.cart.filter(r=>!picked.includes(r));
+    if(!save()){state=JSON.parse(before);return}
+    basket();say(numbers.map(n=>"Заявка принята · "+n).join(" / "));$("history").scrollIntoView();
+  }
+  $("selected").onclick=()=>checkout(false);$("all").onclick=()=>checkout(true);
+  basket();
+  $("product").addEventListener("change",()=>{$("notice").replaceChildren();draw();});
+  draw();
+})();
+</script></body></html>
